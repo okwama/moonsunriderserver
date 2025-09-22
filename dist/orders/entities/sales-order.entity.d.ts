@@ -1,0 +1,33 @@
+import { Rider } from '../../riders/entities/rider.entity';
+import { Client } from '../../clients/entities/client.entity';
+import { SalesOrderItem } from './sales-order-item.entity';
+export declare class SalesOrder {
+    id: number;
+    so_number: string;
+    client_id: number;
+    order_date: Date;
+    expected_delivery_date: Date;
+    subtotal: number;
+    tax_amount: number;
+    total_amount: number;
+    net_price: number;
+    notes: string;
+    created_by: number;
+    salesrep: number;
+    created_at: Date;
+    updated_at: Date;
+    rider_id: number;
+    assigned_at: Date;
+    recepients_name: string;
+    recepients_contact: string;
+    dispatched_by: number;
+    status: string;
+    my_status: number;
+    delivered_at: Date;
+    received_by: number;
+    delivery_image: string;
+    returned_at: Date;
+    rider: Rider;
+    client: Client;
+    items: SalesOrderItem[];
+}
